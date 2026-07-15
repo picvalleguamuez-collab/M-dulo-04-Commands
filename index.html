@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo 4: Commands - OVI Multidimensional Inglés A1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Doulos+SIL&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        .ipa-text { font-family: 'Doulos SIL', monospace; font-size: 1.1em; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .neon-border { box-shadow: 0 0 15px rgba(99, 102, 241, 0.15); }
+        .wave-animation { display: inline-flex; align-items: center; gap: 3px; }
+        .wave-bar { width: 3px; height: 12px; background-color: currentColor; border-radius: 3px; }
+        .playing .wave-bar { animation: bounce 0.8s ease-in-out infinite alternate; }
+        .playing .wave-bar:nth-child(2) { animation-delay: 0.2s; }
+        .playing .wave-bar:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes bounce { 0% { height: 4px; } 100% { height: 20px; } }
+        .custom-scrollbar::-webkit-scrollbar { height: 8px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #1e293b; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 4px; }
+        .tab-content { animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .sit-q-btn.disabled { opacity: 0.6; cursor: not-allowed; }
+        .badge-ʌ { background: #881337; color: #fda4af; border-color: #e11d48; }
+        .badge-ʊ { background: #064e3b; color: #6ee7b7; border-color: #10b981; }
+        .badge-other { background: #1e293b; color: #94a3b8; border-color: #475569; }
+        .volume-slider { accent-color: #4f46e5; }
+        .volume-slider::-webkit-slider-thumb { background: #4f46e5; }
+        .volume-slider::-moz-range-thumb { background: #4f46e5; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
+
+    <header class="relative bg-gradient-to-br from-indigo-950 via-slate-900 to-indigo-900 text-white overflow-hidden border-b border-indigo-500/20">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(99,102,241,0.15),transparent_45%)]"></div>
+        <div class="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 py-12 relative z-10 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <div class="inline-flex items-center gap-3 bg-indigo-900/50 border border-indigo-500/40 rounded-full px-4 py-2 mb-4 shadow-sm mx-auto md:mx-0 backdrop-blur-sm">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Escudo_UNAD.svg/1200px-Escudo_UNAD.svg.png" alt="UNAD Logo" class="h-6 object-contain" onerror="this.style.display='none'">
+                    <span class="text-indigo-200 text-xs sm:text-sm font-bold tracking-widest uppercase">OVI Multidimensional Inglés A1</span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-3">
+                    Módulo 04: Commands
+                </h1>
+                <p class="text-indigo-200 text-lg max-w-2xl font-light">
+                    Dominio de imperativos, análisis fonoaudiológico de las vocales cortas /ʌ/ y /ʊ/, y situaciones de la vida real para dar instrucciones.
+                </p>
+            </div>
+            
+            <div class="flex flex-col items-center md:items-end bg-slate-900/60 p-5 rounded-2xl border border-indigo-500/30 backdrop-blur-md">
+                <div class="text-sm font-semibold text-indigo-400 tracking-wider uppercase mb-1 text-center md:text-right">Universidad Nacional Abierta y a Distancia</div>
+                <div class="text-xs text-slate-400 mb-3 text-center md:text-right font-medium">Plan Integral de Cobertura con Enfoque Territorial</div>
+                <div class="flex gap-4 text-xs text-slate-300">
+                    <span><strong class="text-white">ID:</strong> 900001_M04</span>
+                    <span class="w-1 h-1 rounded-full bg-slate-500 self-center"></span>
+                    <span><strong class="text-white">Versión:</strong> v5_UNAD_2026</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PANEL DE VOZ AVANZADO -->
+    <section class="bg-slate-800 border-b border-slate-700 py-4 px-6 sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-indigo-600/20 border border-indigo-500/40 flex items-center justify-center">
+                    <i class="fa-solid fa-wand-magic-sparkles text-indigo-400 animate-pulse"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-slate-200">Panel de Voz Avanzado (Gemini Live)</h3>
+                    <p class="text-xs text-slate-400">Alterna entre voces nativas, ajusta velocidad y volumen.</p>
+                </div>
+            </div>
+            
+            <div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
+                <!-- Selector de Voz -->
+                <div class="flex items-center gap-2 bg-slate-900 px-3 py-2 rounded-xl border border-slate-700 text-xs w-full sm:w-auto justify-between">
+                    <span class="text-slate-400"><i class="fa-solid fa-headset mr-2"></i>Tutor:</span>
+                    <select id="voiceSelector" class="bg-transparent text-indigo-300 focus:outline-none font-bold cursor-pointer">
+                        <option value="Aoede" class="bg-slate-900">Aoede (Cálida / Mujer)</option>
+                        <option value="Kore" class="bg-slate-900" selected>Kore (Profesional / Mujer)</option>
+                        <option value="Zephyr" class="bg-slate-900">Zephyr (Joven / Hombre)</option>
+                        <option value="Puck" class="bg-slate-900">Puck (Adolescente / Alegre)</option>
+                        <option value="Charon" class="bg-slate-900">Charon (Profundo / Hombre)</option>
+                    </select>
+                </div>
+
+                <!-- Control de Velocidad -->
+                <div class="flex items-center gap-2 bg-slate-900 px-3 py-2 rounded-xl border border-slate-700 text-xs w-full sm:w-auto justify-between">
+                    <span class="text-slate-400"><i class="fa-solid fa-gauge mr-2"></i>Velocidad:</span>
+                    <select id="voiceSpeed" class="bg-transparent text-indigo-300 focus:outline-none font-bold cursor-pointer">
+                        <option value="0.75" class="bg-slate-900">0.75x (Fonoaudiología)</option>
+                        <option value="0.9" class="bg-slate-900" selected>0.9x (Educativo)</option>
+                        <option value="1.0" class="bg-slate-900">1.0x (Nativo)</option>
+                    </select>
+                </div>
+
+                <!-- Control de Volumen -->
+                <div class="flex items-center gap-2 bg-slate-900 px-3 py-2 rounded-xl border border-slate-700 text-xs w-full sm:w-auto">
+                    <i class="fa-solid fa-volume-high text-slate-400"></i>
+                    <input type="range" id="volumeSlider" class="volume-slider w-24 bg-transparent cursor-pointer" min="0.5" max="2.0" step="0.1" value="1.5">
+                    <span id="volumeDisplay" class="text-indigo-300 font-bold w-8 text-center">1.5x</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-4 gap-8">
+        
+        <aside class="lg:col-span-1 space-y-4">
+            <div class="bg-slate-800 rounded-2xl p-5 border border-slate-700 shadow-xl sticky top-28">
+                <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Navegación del OVI</h3>
+                <nav class="space-y-2" id="oviNav">
+                    <button onclick="switchTab('pedagogia')" class="nav-btn active w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all bg-indigo-600 text-white" data-target="pedagogia">
+                        <span><i class="fa-solid fa-bullseye mr-3"></i>1. Pedagogía</span>
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                    <button onclick="switchTab('teoria')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="teoria">
+                        <span><i class="fa-solid fa-book-open mr-3 text-sky-400"></i>2. Marco Teórico</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                    <button onclick="switchTab('situaciones')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="situaciones">
+                        <span><i class="fa-solid fa-comments-dialog mr-3 text-emerald-400"></i>3. Situaciones Reales</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                    <button onclick="switchTab('fonetica')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="fonetica">
+                        <span><i class="fa-solid fa-ear-listening mr-3 text-amber-400"></i>4. Fonética</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                    <button onclick="switchTab('sandbox')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="sandbox">
+                        <span><i class="fa-solid fa-microphone-lines mr-3 text-purple-400"></i>5. Sandbox</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                    <button onclick="switchTab('evaluacion')" class="nav-btn w-full flex items-center justify-between py-3 px-4 rounded-xl text-left font-semibold text-sm transition-all hover:bg-slate-700 text-slate-300" data-target="evaluacion">
+                        <span><i class="fa-solid fa-graduation-cap mr-3 text-rose-400"></i>6. Práctica & Eval</span>
+                        <i class="fa-solid fa-chevron-right text-xs opacity-50"></i>
+                    </button>
+                </nav>
+            </div>
+        </aside>
+
+        <div class="lg:col-span-3 space-y-8">
+            
+            <!-- SECCIÓN 1: PEDAGOGÍA -->
+            <section id="tab-pedagogia" class="tab-content space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl">
+                    <h2 class="text-3xl font-bold mb-6 text-indigo-400 border-b border-slate-700 pb-4">
+                        <i class="fa-solid fa-circle-info mr-3 text-indigo-400"></i>Estructura Pedagógica
+                    </h2>
+                    
+                    <div class="grid md:grid-cols-2 gap-8 mb-8">
+                        <div class="bg-slate-900/50 p-6 rounded-xl border border-indigo-500/10">
+                            <h3 class="text-xl font-bold text-slate-200 mb-3 flex items-center gap-2">
+                                <span class="text-2xl">🎯</span> Objetivo General
+                            </h3>
+                            <p class="text-slate-300 leading-relaxed text-justify mt-3">
+                                Desarrollar la competencia comunicativa para dar y recibir instrucciones precisas (Commands/Imperatives) en contextos de viaje, estudio y convivencia. El estudiante diferenciará estructuras afirmativas y negativas, evitando la fosilización de la pronunciación incorrecta de las vocales cortas inglesas, mientras se visualiza en escenarios reales como cocinas, gimnasios, aulas y emergencias.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-slate-900/50 p-6 rounded-xl border border-indigo-500/10">
+                            <h3 class="text-xl font-bold text-slate-200 mb-3 flex items-center gap-2">
+                                <span class="text-2xl">🧰</span> The Grammar Toolbox
+                            </h3>
+                            <div class="space-y-4">
+                                <div class="bg-slate-800 p-3 rounded border border-slate-700">
+                                    <h4 class="text-emerald-400 font-bold text-sm">Afirmativos (Do!)</h4>
+                                    <p class="text-xs text-slate-300 mt-1">Usa directamente la forma base del verbo, sin "You".</p>
+                                    <p class="text-xs text-emerald-300 font-mono mt-1"><strong>Cut</strong> the onions. | <strong>Stop</strong> the car.</p>
+                                </div>
+                                <div class="bg-slate-800 p-3 rounded border border-slate-700">
+                                    <h4 class="text-rose-400 font-bold text-sm">Negativos (Don't!)</h4>
+                                    <p class="text-xs text-slate-300 mt-1">Anteponer siempre "Don't" (Do not) antes del verbo base.</p>
+                                    <p class="text-xs text-rose-300 font-mono mt-1"><strong>Don't touch</strong> the pan. | <strong>Don't run</strong>.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 2: MARCO TEÓRICO -->
+            <section id="tab-teoria" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl">
+                    <h2 class="text-3xl font-bold mb-6 text-sky-400 border-b border-slate-700 pb-4">
+                        <i class="fa-solid fa-book-open mr-3 text-sky-400"></i>Marco Teórico – Imperativos
+                    </h2>
+                    
+                    <div class="bg-indigo-950/40 p-6 rounded-xl border border-indigo-500/20 mb-8">
+                        <p class="text-slate-300 text-lg leading-relaxed italic">
+                            "Imagina que estás en una cocina profesional, en un gimnasio, en un aula o en una emergencia. En cada lugar, las personas usan <strong>imperativos</strong> para darte instrucciones: <em>'Cut the onions', 'Don't touch', 'Stand behind the line'</em>. Aprender estas estructuras te permitirá desenvolverte con confianza en cualquier situación."
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-slate-900 p-6 rounded-xl border border-slate-700 shadow-inner">
+                            <h4 class="font-bold text-emerald-400 mb-4"><i class="fa-solid fa-list-check mr-2"></i>Reglas de Oro</h4>
+                            <ul class="space-y-4 text-sm text-slate-300">
+                                <li class="flex items-start gap-3">
+                                    <span class="bg-slate-800 p-1.5 rounded text-emerald-400"><i class="fa-solid fa-check"></i></span>
+                                    <div>
+                                        <strong class="text-white block">Afirmativo</strong>
+                                        <span class="text-xs text-slate-400">Verbo en forma base + complemento.<br><span class="text-emerald-300 font-mono">"Cut the vegetables."</span></span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="bg-slate-800 p-1.5 rounded text-rose-400"><i class="fa-solid fa-circle-xmark"></i></span>
+                                    <div>
+                                        <strong class="text-white block">Negativo</strong>
+                                        <span class="text-xs text-slate-400">"Don't" + verbo base + complemento.<br><span class="text-rose-300 font-mono">"Don't touch the hot pan."</span></span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="bg-slate-800 p-1.5 rounded text-amber-400"><i class="fa-solid fa-people-group"></i></span>
+                                    <div>
+                                        <strong class="text-white block">Uso contextual</strong>
+                                        <span class="text-xs text-slate-400">Se usan para dar órdenes, consejos, advertencias o instrucciones.</span>
+                                    </div>
+                                </li>
+                            </ul>
+                            <button onclick="playCustomAudio('Cut the vegetables. Don\'t touch the hot pan.')" class="mt-6 w-full text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white py-3 rounded-xl border border-slate-600 transition-colors flex justify-center items-center gap-2">
+                                <i class="fa-solid fa-volume-high text-amber-400"></i> Escuchar ejemplos
+                            </button>
+                        </div>
+                        
+                        <div class="bg-slate-900 p-6 rounded-xl border border-slate-700 shadow-inner flex flex-col justify-between">
+                            <div>
+                                <h4 class="font-bold text-amber-400 mb-4"><i class="fa-solid fa-pen-to-square mr-2"></i>Actividad Reflexiva</h4>
+                                <p class="text-xs text-slate-400 mb-4">Piensa en tu entorno cotidiano (tu casa, tu trabajo, tu universidad). Escribe 3 imperativos afirmativos y 2 negativos que usarías en ese contexto.</p>
+                                <textarea id="reflexiveText" class="w-full bg-slate-950 border border-slate-700 p-4 rounded-xl text-sm text-slate-200 focus:ring-2 focus:ring-sky-500 focus:border-transparent outline-none transition-all resize-none h-32" placeholder="Ej: Open the window. Don't leave the door open. Turn off the lights."></textarea>
+                            </div>
+                            <div class="mt-4 text-xs text-slate-500 text-right flex justify-end gap-4">
+                                <span><i class="fa-regular fa-clock mr-1"></i> 5 min</span>
+                                <button onclick="playCustomAudio(document.getElementById('reflexiveText').value)" class="text-sky-400 hover:text-sky-300 transition-colors"><i class="fa-solid fa-play"></i> Escuchar mis comandos</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 3: SITUACIONES (4 ESCENARIOS CON PREGUNTAS) -->
+            <section id="tab-situaciones" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 shadow-2xl">
+                    <h2 class="text-3xl font-bold mb-4 text-emerald-400">
+                        <i class="fa-solid fa-comments mr-3 text-emerald-400"></i>Situaciones Reales Multicontextuales
+                    </h2>
+                    <p class="text-slate-300 mb-6">
+                        Los imperativos se usan para dar órdenes, advertencias o consejos en la vida cotidiana. Explora estos escenarios dinámicos y responde las preguntas.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+                        <button onclick="switchSituation('kitchen')" id="btn-sit-kitchen" class="sit-tab-btn active bg-indigo-600 text-white font-semibold py-3 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-fire-burner"></i> En la Cocina
+                        </button>
+                        <button onclick="switchSituation('gym')" id="btn-sit-gym" class="sit-tab-btn bg-slate-900 text-slate-300 hover:bg-slate-700 font-semibold py-3 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-dumbbell"></i> En el Gimnasio
+                        </button>
+                        <button onclick="switchSituation('class')" id="btn-sit-class" class="sit-tab-btn bg-slate-900 text-slate-300 hover:bg-slate-700 font-semibold py-3 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-chalkboard-user"></i> En el Aula
+                        </button>
+                        <button onclick="switchSituation('emergency')" id="btn-sit-emergency" class="sit-tab-btn bg-slate-900 text-slate-300 hover:bg-slate-700 font-semibold py-3 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-triangle-exclamation"></i> Emergencia
+                        </button>
+                    </div>
+
+                    <!-- SITUACIÓN 1: COCINA -->
+                    <div id="sit-kitchen" class="situation-pane space-y-6">
+                        <div class="grid lg:grid-cols-5 gap-6 items-center">
+                            <div class="lg:col-span-3 space-y-4">
+                                <div class="bg-indigo-950/30 border border-indigo-500/20 p-5 rounded-xl">
+                                    <span class="text-xs uppercase font-extrabold text-indigo-400 bg-indigo-950 px-2.5 py-1 rounded-md border border-indigo-800">Contexto Laboral: Restaurante</span>
+                                    <h3 class="text-lg font-bold mt-3 text-white">Hora pico (Rush hour)</h3>
+                                </div>
+                                <div class="space-y-3 bg-slate-900/60 p-5 rounded-xl border border-slate-700 font-mono text-sm">
+                                    <p class="text-indigo-300"><strong>Head Chef:</strong> "<span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">Cut</span> the onions and <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">wash</span> the tomatoes!"</p>
+                                    <p class="text-emerald-400"><strong>Assistant:</strong> "Yes, Chef! Where is the salt?"</p>
+                                    <p class="text-indigo-300"><strong>Head Chef:</strong> "<span class="bg-rose-500/20 text-rose-300 px-1 rounded font-bold">Don't use</span> the salt yet! <span class="bg-rose-500/20 text-rose-300 px-1 rounded font-bold">Don't touch</span> the hot pan!"</p>
+                                </div>
+                                <button onclick="playCustomAudio('Cut the onions and wash the tomatoes! Yes, Chef! Where is the salt? Don\'t use the salt yet! Don\'t touch the hot pan!')" class="audio-control-btn w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-3 shadow-lg">
+                                    <span class="wave-animation"><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span></span> Escuchar Escenario
+                                </button>
+                            </div>
+                            <div class="lg:col-span-2 bg-slate-900 p-6 rounded-2xl border border-slate-700 text-center">
+                                <i class="fa-solid fa-utensils text-6xl text-emerald-500 mb-3 block"></i>
+                                <h4 class="font-bold text-white text-md">Kitchen Commands</h4>
+                                <p class="text-xs text-slate-400 mt-2">Observa que el chef no dice "You cut" o "You don't touch". Las órdenes omiten el pronombre.</p>
+                            </div>
+                        </div>
+                        <!-- Preguntas Cocina -->
+                        <div class="mt-6 pt-4 border-t border-slate-700">
+                            <h4 class="text-md font-bold text-indigo-300 mb-3">🍳 Comprensión (3 preguntas)</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">1. ¿Qué instrucción NEGATIVA da el Chef?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('kit_q1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Cut the onions.</button>
+                                        <button onclick="checkSitQuestion('kit_q1', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Don't touch the hot pan.</button>
+                                        <button onclick="checkSitQuestion('kit_q1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Wash the tomatoes.</button>
+                                    </div>
+                                    <div id="feedback-kit_q1" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">2. ¿Qué debe hacer el ayudante con los tomates?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('kit_q2', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Wash them.</button>
+                                        <button onclick="checkSitQuestion('kit_q2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Cut them.</button>
+                                        <button onclick="checkSitQuestion('kit_q2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Eat them.</button>
+                                    </div>
+                                    <div id="feedback-kit_q2" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">3. ¿Qué NO debe usar el ayudante?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('kit_q3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) The onions.</button>
+                                        <button onclick="checkSitQuestion('kit_q3', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) The salt.</button>
+                                        <button onclick="checkSitQuestion('kit_q3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) The tomatoes.</button>
+                                    </div>
+                                    <div id="feedback-kit_q3" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SITUACIÓN 2: GIMNASIO -->
+                    <div id="sit-gym" class="situation-pane hidden space-y-6">
+                        <div class="grid lg:grid-cols-5 gap-6 items-center">
+                            <div class="lg:col-span-3 space-y-4">
+                                <div class="bg-indigo-950/30 border border-indigo-500/20 p-5 rounded-xl">
+                                    <span class="text-xs uppercase font-extrabold text-teal-400 bg-teal-950 px-2.5 py-1 rounded-md border border-teal-800">Contexto Social: Entrenamiento</span>
+                                    <h3 class="text-lg font-bold mt-3 text-white">Instrucciones del Coach</h3>
+                                </div>
+                                <div class="space-y-3 bg-slate-900/60 p-5 rounded-xl border border-slate-700 font-mono text-sm">
+                                    <p class="text-teal-300"><strong>Coach:</strong> "Come on! <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">Push</span> harder! <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">Breathe</span> in."</p>
+                                    <p class="text-slate-300"><strong>Client:</strong> "I am very tired."</p>
+                                    <p class="text-teal-300"><strong>Coach:</strong> "<span class="bg-rose-500/20 text-rose-300 px-1 rounded font-bold">Don't stop</span> now! You can do it. <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">Drink</span> some water."</p>
+                                </div>
+                                <button onclick="playCustomAudio('Come on! Push harder! Breathe in. I am very tired. Don\'t stop now! You can do it. Drink some water.')" class="audio-control-btn w-full sm:w-auto bg-teal-600 hover:bg-teal-500 text-white font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-3 shadow-lg">
+                                    <span class="wave-animation"><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span></span> Escuchar Escenario
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Preguntas Gimnasio -->
+                        <div class="mt-6 pt-4 border-t border-slate-700">
+                            <h4 class="text-md font-bold text-indigo-300 mb-3">🏋️ Comprensión (3 preguntas)</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">1. ¿Qué instrucción NEGATIVA da el Coach?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('gym_q1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Push harder.</button>
+                                        <button onclick="checkSitQuestion('gym_q1', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Don't stop.</button>
+                                        <button onclick="checkSitQuestion('gym_q1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Breathe in.</button>
+                                    </div>
+                                    <div id="feedback-gym_q1" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">2. ¿Qué debe hacer el cliente cuando está cansado?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('gym_q2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Stop.</button>
+                                        <button onclick="checkSitQuestion('gym_q2', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Drink water.</button>
+                                        <button onclick="checkSitQuestion('gym_q2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Leave.</button>
+                                    </div>
+                                    <div id="feedback-gym_q2" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">3. ¿Qué debe hacer el cliente primero según el Coach?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('gym_q3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Drink water.</button>
+                                        <button onclick="checkSitQuestion('gym_q3', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Push harder.</button>
+                                        <button onclick="checkSitQuestion('gym_q3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Breathe in.</button>
+                                    </div>
+                                    <div id="feedback-gym_q3" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SITUACIÓN 3: AULA -->
+                    <div id="sit-class" class="situation-pane hidden space-y-6">
+                        <div class="grid lg:grid-cols-5 gap-6 items-center">
+                            <div class="lg:col-span-3 space-y-4">
+                                <div class="bg-indigo-950/30 border border-indigo-500/20 p-5 rounded-xl">
+                                    <span class="text-xs uppercase font-extrabold text-amber-400 bg-amber-950 px-2.5 py-1 rounded-md border border-amber-800">Contexto Académico: Clase</span>
+                                    <h3 class="text-lg font-bold mt-3 text-white">Reglas del Profesor</h3>
+                                </div>
+                                <div class="space-y-3 bg-slate-900/60 p-5 rounded-xl border border-slate-700 font-mono text-sm">
+                                    <p class="text-amber-300"><strong>Professor:</strong> "<span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">Open</span> your books on page ten. <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">Listen</span> to the audio."</p>
+                                    <p class="text-amber-300"><strong>Professor:</strong> "And please, <span class="bg-rose-500/20 text-rose-300 px-1 rounded font-bold">don't use</span> your cellphones during the exam."</p>
+                                </div>
+                                <button onclick="playCustomAudio('Open your books on page ten. Listen to the audio. And please, don\'t use your cellphones during the exam.')" class="audio-control-btn w-full sm:w-auto bg-amber-600 hover:bg-amber-500 text-white font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-3 shadow-lg">
+                                    <span class="wave-animation"><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span></span> Escuchar Escenario
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Preguntas Aula -->
+                        <div class="mt-6 pt-4 border-t border-slate-700">
+                            <h4 class="text-md font-bold text-indigo-300 mb-3">📚 Comprensión (3 preguntas)</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">1. ¿Qué deben hacer los estudiantes con los libros?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('cls_q1', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Open them.</button>
+                                        <button onclick="checkSitQuestion('cls_q1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Close them.</button>
+                                        <button onclick="checkSitQuestion('cls_q1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Write in them.</button>
+                                    </div>
+                                    <div id="feedback-cls_q1" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">2. ¿Qué deben escuchar los estudiantes?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('cls_q2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) The professor.</button>
+                                        <button onclick="checkSitQuestion('cls_q2', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) The audio.</button>
+                                        <button onclick="checkSitQuestion('cls_q2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) The music.</button>
+                                    </div>
+                                    <div id="feedback-cls_q2" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">3. ¿Qué NO deben usar los estudiantes durante el examen?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('cls_q3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Books.</button>
+                                        <button onclick="checkSitQuestion('cls_q3', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Cellphones.</button>
+                                        <button onclick="checkSitQuestion('cls_q3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Notebooks.</button>
+                                    </div>
+                                    <div id="feedback-cls_q3" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SITUACIÓN 4: EMERGENCIA -->
+                    <div id="sit-emergency" class="situation-pane hidden space-y-6">
+                        <div class="grid lg:grid-cols-5 gap-6 items-center">
+                            <div class="lg:col-span-3 space-y-4">
+                                <div class="bg-indigo-950/30 border border-indigo-500/20 p-5 rounded-xl">
+                                    <span class="text-xs uppercase font-extrabold text-rose-400 bg-rose-950 px-2.5 py-1 rounded-md border border-rose-800">Contexto Público: Emergencia</span>
+                                    <h3 class="text-lg font-bold mt-3 text-white">Policía en la calle</h3>
+                                </div>
+                                <div class="space-y-3 bg-slate-900/60 p-5 rounded-xl border border-slate-700 font-mono text-sm">
+                                    <p class="text-rose-300"><strong>Police Officer:</strong> "<span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">Stop</span> the car! <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">Stay</span> in the vehicle!"</p>
+                                    <p class="text-slate-300"><strong>Driver:</strong> "What happened?"</p>
+                                    <p class="text-rose-300"><strong>Police Officer:</strong> "There is an accident. <span class="bg-rose-500/20 text-rose-300 px-1 rounded font-bold">Don't move</span> and <span class="bg-emerald-500/20 text-emerald-300 px-1 rounded font-bold">wait</span> here."</p>
+                                </div>
+                                <button onclick="playCustomAudio('Stop the car! Stay in the vehicle! What happened? There is an accident. Don\'t move and wait here.')" class="audio-control-btn w-full sm:w-auto bg-rose-600 hover:bg-rose-500 text-white font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-3 shadow-lg">
+                                    <span class="wave-animation"><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span></span> Escuchar Escenario
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Preguntas Emergencia -->
+                        <div class="mt-6 pt-4 border-t border-slate-700">
+                            <h4 class="text-md font-bold text-indigo-300 mb-3">🚨 Comprensión (3 preguntas)</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">1. ¿Qué instrucción NEGATIVA da el oficial?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('emg_q1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Stop the car.</button>
+                                        <button onclick="checkSitQuestion('emg_q1', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Don't move.</button>
+                                        <button onclick="checkSitQuestion('emg_q1', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Stay in the vehicle.</button>
+                                    </div>
+                                    <div id="feedback-emg_q1" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">2. ¿Qué debe hacer el conductor primero?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('emg_q2', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) Stop the car.</button>
+                                        <button onclick="checkSitQuestion('emg_q2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) Wait here.</button>
+                                        <button onclick="checkSitQuestion('emg_q2', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) Move the car.</button>
+                                    </div>
+                                    <div id="feedback-emg_q2" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-200 font-semibold">3. ¿Qué hay en la calle según el oficial?</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 mt-2">
+                                        <button onclick="checkSitQuestion('emg_q3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">A) A party.</button>
+                                        <button onclick="checkSitQuestion('emg_q3', this)" data-correct="true" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">B) An accident.</button>
+                                        <button onclick="checkSitQuestion('emg_q3', this)" class="sit-q-btn text-left p-2 rounded-lg border border-slate-600 hover:bg-slate-800 text-sm text-slate-300">C) A police car.</button>
+                                    </div>
+                                    <div id="feedback-emg_q3" class="hidden mt-2 text-sm font-bold"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- SECCIÓN 4: FONÉTICA (CON DIAGRAMA VISUAL) -->
+            <section id="tab-fonetica" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl space-y-8">
+                    <div>
+                        <h2 class="text-3xl font-bold text-amber-400 mb-2">
+                            <i class="fa-solid fa-waveform-lines mr-3 text-amber-400"></i>Laboratorio de Fonética Avanzada
+                        </h2>
+                        <p class="text-slate-300 text-sm">
+                            El peligro oculto de los imperativos: Las vocales cortas. Aprende a distinguir la /ʌ/ (relajada) de la /ʊ/ (redondeada).
+                        </p>
+                    </div>
+
+                    <!-- Diagrama visual -->
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-slate-900/60 p-5 rounded-xl border-t-4 border-rose-500">
+                            <h4 class="font-bold text-rose-400 text-lg flex items-center justify-between">
+                                1. La Vocal /ʌ/ (Relajada)
+                                <button onclick="playCustomAudio('Cut, touch, run, jump.')" class="bg-rose-900/50 hover:bg-rose-600 px-3 py-1 rounded text-xs text-white transition-colors">🔊 Escuchar</button>
+                            </h4>
+                            <p class="text-xs text-slate-400 mt-2">Cae la mandíbula relajada hacia abajo (como un suspiro). NO es una 'o' ni una 'a' abierta española. Es el sonido en <strong>Cut</strong> y <strong>Touch</strong>.</p>
+                            <div class="mt-3 flex items-center justify-center gap-4 text-3xl">
+                                <span class="bg-slate-800 px-3 py-2 rounded-lg border border-rose-500/30">👄</span>
+                                <span class="text-rose-400 text-sm font-mono">/ʌ/</span>
+                                <span class="text-xs text-slate-400">→ mandíbula abajo, lengua relajada</span>
+                            </div>
+                            <span class="block mt-3 bg-slate-800 px-2 py-1 rounded text-xs font-mono text-center border border-slate-700 text-rose-300">Cut, Touch, Run, Jump, Shut</span>
+                        </div>
+                        <div class="bg-slate-900/60 p-5 rounded-xl border-t-4 border-emerald-500">
+                            <h4 class="font-bold text-emerald-400 text-lg flex items-center justify-between">
+                                2. La Vocal /ʊ/ (Redonda y Corta)
+                                <button onclick="playCustomAudio('Put, push, pull, look.')" class="bg-emerald-900/50 hover:bg-emerald-600 px-3 py-1 rounded text-xs text-white transition-colors">🔊 Escuchar</button>
+                            </h4>
+                            <p class="text-xs text-slate-400 mt-2">Los labios se redondean un poco, pero el sonido es muy corto. NO es una 'u' larga como en español. Es el sonido en <strong>Put</strong> y <strong>Push</strong>.</p>
+                            <div class="mt-3 flex items-center justify-center gap-4 text-3xl">
+                                <span class="bg-slate-800 px-3 py-2 rounded-lg border border-emerald-500/30">👄</span>
+                                <span class="text-emerald-400 text-sm font-mono">/ʊ/</span>
+                                <span class="text-xs text-slate-400">→ labios redondeados, corto</span>
+                            </div>
+                            <span class="block mt-3 bg-slate-800 px-2 py-1 rounded text-xs font-mono text-center border border-slate-700 text-emerald-300">Put, Push, Pull, Look, Cook</span>
+                        </div>
+                    </div>
+
+                    <!-- Vocabulary Table con badges -->
+                    <div class="mt-8">
+                        <h3 class="text-xl font-bold text-indigo-300 mb-4"><i class="fa-solid fa-table-list mr-2"></i>Matriz de Verbos / Comandos (30 Ejemplos)</h3>
+                        <div class="overflow-x-auto rounded-xl border border-slate-700 custom-scrollbar max-h-96">
+                            <table class="w-full text-left border-collapse bg-slate-900/50">
+                                <thead class="sticky top-0 z-10 shadow-md">
+                                    <tr class="bg-slate-800 text-slate-300 text-xs uppercase tracking-wider">
+                                        <th class="p-4 font-bold border-b border-slate-700">Comando</th>
+                                        <th class="p-4 font-bold border-b border-slate-700">Significado</th>
+                                        <th class="p-4 font-bold border-b border-slate-700">Fonoaudiología (IPA)</th>
+                                        <th class="p-4 font-bold border-b border-slate-700">Clasificación</th>
+                                        <th class="p-4 font-bold border-b border-slate-700 text-center">Audio AI</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-slate-300 text-sm divide-y divide-slate-800" id="vocabularyTableBody">
+                                    <!-- Populated via JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 5: SANDBOX -->
+            <section id="tab-sandbox" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl space-y-6">
+                    <div>
+                        <h2 class="text-3xl font-bold text-purple-400 mb-2">
+                            <i class="fa-solid fa-cubes-stacked mr-3 text-purple-400"></i>Sandbox de Voz Inteligente
+                        </h2>
+                        <p class="text-slate-300 text-sm">
+                            Redacta tus propias instrucciones para un trabajador, estudiante o familiar usando Imperativos Afirmativos y Negativos.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <textarea id="sandboxText" rows="3" class="w-full bg-slate-900 border border-slate-700 rounded-xl p-5 text-slate-100 font-mono text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none transition-all resize-none" placeholder="Ej: Clean the kitchen immediately. Don't use hot water."></textarea>
+                        
+                        <div class="flex justify-end bg-slate-900 p-4 rounded-xl border border-slate-700">
+                            <button onclick="speakSandbox()" class="w-full sm:w-auto bg-purple-600 hover:bg-purple-500 text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 transition-all shadow-md">
+                                <i class="fa-solid fa-paper-plane"></i> Procesar y Escuchar con IA
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Scramble -->
+                    <div class="mt-10 pt-8 border-t border-slate-700">
+                        <h3 class="text-xl font-bold text-indigo-300 mb-4"><i class="fa-solid fa-layer-group mr-2"></i>Desafío de Sintaxis (Scramble)</h3>
+                        <div class="bg-slate-900 rounded-xl p-6 border border-slate-700">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm font-bold text-emerald-400" id="scramble-level">Oración 1</span>
+                                <button onclick="nextScramble()" class="text-xs text-indigo-400 hover:text-indigo-300"><i class="fa-solid fa-rotate-right"></i> Cambiar</button>
+                            </div>
+                            <div id="scramble-answer-box" class="min-h-[60px] bg-slate-800 border-2 border-dashed border-slate-600 rounded-lg p-3 flex flex-wrap gap-2 mb-6 cursor-pointer hover:bg-slate-700/50 transition-colors" onclick="returnScrambleWord()"></div>
+                            <div id="scramble-word-bank" class="flex flex-wrap gap-2 justify-center mb-6"></div>
+                            <div class="flex items-center justify-between">
+                                <div id="scramble-feedback" class="text-sm font-bold"></div>
+                                <button id="scramble-listen-btn" onclick="playScrambleAudio()" class="hidden bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2 px-4 rounded-xl items-center gap-2 transition-all shadow-lg">
+                                    <i class="fa-solid fa-volume-high"></i> Escuchar Exito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 6: EVALUACIÓN -->
+            <section id="tab-evaluacion" class="tab-content hidden space-y-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 md:p-10 shadow-2xl space-y-8">
+                    <div>
+                        <h2 class="text-3xl font-bold text-rose-400 mb-2">
+                            <i class="fa-solid fa-trophy mr-3 text-rose-400"></i>Laboratorio de Práctica & Evaluación
+                        </h2>
+                    </div>
+
+                    <!-- Minijuego Fonemas -->
+                    <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-700">
+                        <div class="flex justify-between items-center mb-4 border-b border-slate-700 pb-3">
+                            <h3 class="text-lg font-bold text-amber-400"><i class="fa-solid fa-gamepad mr-2"></i>Clasificador: /ʌ/ vs /ʊ/ vs Otras</h3>
+                        </div>
+                        <div id="game-card" class="text-center py-6 space-y-4">
+                            <div id="game-word" class="text-3xl font-extrabold text-white font-mono tracking-wider">CUT</div>
+                            <button onclick="playGameWord()" class="bg-slate-800 hover:bg-slate-700 text-indigo-300 font-bold px-4 py-2 rounded-xl text-xs inline-flex items-center gap-2 border border-slate-700 transition-all">
+                                <i class="fa-solid fa-play"></i> Escuchar Sonido
+                            </button>
+                            <div class="grid grid-cols-3 gap-3 max-w-md mx-auto pt-4">
+                                <button onclick="checkPhoneme('/ʌ/')" class="bg-slate-900 border border-slate-700 hover:border-rose-500 hover:bg-rose-600/20 text-slate-300 font-mono font-bold py-3 rounded-xl transition-all">/ʌ/ Relajada</button>
+                                <button onclick="checkPhoneme('/ʊ/')" class="bg-slate-900 border border-slate-700 hover:border-emerald-500 hover:bg-emerald-600/20 text-slate-300 font-mono font-bold py-3 rounded-xl transition-all">/ʊ/ Redondeada</button>
+                                <button onclick="checkPhoneme('Other')" class="bg-slate-900 border border-slate-700 hover:border-indigo-500 hover:bg-indigo-600/20 text-slate-300 font-mono font-bold py-3 rounded-xl transition-all">Otro sonido</button>
+                            </div>
+                            <div id="game-feedback" class="text-sm font-semibold h-6 text-slate-400 mt-2"></div>
+                        </div>
+                    </div>
+
+                    <!-- Drag and Drop -->
+                    <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-700 space-y-4">
+                        <h3 class="text-lg font-bold text-indigo-300"><i class="fa-solid fa-puzzle-piece mr-2"></i>Simulador de Comando</h3>
+                        <p class="text-xs text-slate-300">¿Cómo darías una orden a un niño para que <strong class="text-amber-300">NO toque</strong> el fuego?</p>
+                        
+                        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                            <button onclick="checkDragOption('incorrect')" class="p-4 bg-slate-900 hover:bg-slate-850 rounded-xl border border-slate-700 text-left hover:border-rose-500/40 transition-all">
+                                <p class="font-mono text-rose-400 font-bold">You don't touch the fire.</p>
+                                <p class="text-xs text-slate-500 mt-1">"You" convierte la frase en una afirmación normal, perdiendo el peso de imperativo.</p>
+                            </button>
+                            <button onclick="checkDragOption('correct')" class="p-4 bg-slate-900 hover:bg-slate-850 rounded-xl border border-slate-700 text-left hover:border-emerald-500/40 transition-all">
+                                <p class="font-mono text-emerald-400 font-bold">Don't touch the fire!</p>
+                                <p class="text-xs text-slate-500 mt-1">Estructura correcta: Negación + Verbo Base (sin pronombre).</p>
+                            </button>
+                        </div>
+                        <div id="drag-feedback" class="text-sm font-semibold h-6 text-center mt-2"></div>
+                    </div>
+
+                    <!-- The Shine Challenge -->
+                    <div class="bg-gradient-to-br from-indigo-950 to-slate-900 rounded-2xl border border-indigo-500/20 p-6 md:p-8 shadow-xl">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-amber-300 mb-2">🌟 El Reto para Brillar (Shine)</h3>
+                                <p class="text-slate-300 text-sm max-w-2xl leading-relaxed">
+                                    Graba un video de 60 segundos asumiendo el rol de un Head Chef en un restaurante de alto nivel. Da **5 imperativos afirmativos** y **2 negativos** a tu equipo (Ej. "Chop the onions! Don't burn the garlic!"). ¡Mantén la energía alta!
+                                </p>
+                            </div>
+                            <button class="w-full md:w-auto bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-slate-900 font-black px-6 py-3.5 rounded-xl text-sm transition-all flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fa-solid fa-cloud-arrow-up"></i> Cargar Video
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DESCARGA OFFLINE -->
+            <section class="mt-8">
+                <div class="bg-emerald-900/30 border border-emerald-500/30 rounded-2xl p-8 text-center shadow-lg relative overflow-hidden">
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.1),transparent_70%)]"></div>
+                    <div class="relative z-10 space-y-4">
+                        <h3 class="text-2xl font-bold text-emerald-400"><i class="fa-solid fa-download mr-2"></i>Descarga este OVI para uso Offline</h3>
+                        <p class="text-slate-300 max-w-2xl mx-auto">
+                            Guarda este archivo interactivo en tu dispositivo y ábrelo con tu navegador cuando quieras. <strong class="text-white">No necesitas conexión a internet para estudiar</strong> (las funciones de IA usarán el motor de voz nativo de tu PC o celular de respaldo).
+                        </p>
+                        <button onclick="downloadOfflineOVI()" id="btnDownloadOffline" class="mt-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-8 rounded-xl inline-flex items-center justify-center gap-3 transition-all shadow-lg hover:-translate-y-0.5">
+                            <i class="fa-solid fa-file-arrow-down text-xl"></i> Descargar OVI (Versión Portable)
+                        </button>
+                        <p class="text-xs text-slate-400 mt-4">Pesa menos de 100KB y contiene toda la estructura, juegos interactivos y estilos encapsulados.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- NAVEGADOR DE MÓDULOS -->
+            <section class="mt-8">
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-6 shadow-lg">
+                    <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                        <button onclick="navigateModule('prev')" class="bg-slate-700 hover:bg-indigo-600 text-slate-200 font-bold py-2.5 px-6 rounded-xl text-sm transition-all flex items-center gap-2 shadow-md">
+                            <i class="fa-solid fa-arrow-left"></i> Anterior
+                        </button>
+                        
+                        <div class="flex items-center gap-3 bg-slate-900 px-4 py-2 rounded-xl border border-slate-700">
+                            <i class="fa-solid fa-arrow-right-arrow-left text-indigo-400"></i>
+                            <select id="moduleSelector" class="bg-transparent text-white font-semibold text-sm focus:outline-none cursor-pointer">
+                                <option value="M1">Módulo 1: Greetings</option>
+                                <option value="M2">Módulo 2: Family & Friends</option>
+                                <option value="M3">Módulo 3: Places</option>
+                                <option value="M4" selected>Módulo 4: Commands</option>
+                                <option value="M5">Módulo 5: Continuous</option>
+                                <option value="M6">Módulo 6: Routines</option>
+                                <option value="M7">Módulo 7: Description</option>
+                                <option value="M8">Módulo 8: Past of Be</option>
+                                <option value="M9">Módulo 9: Comparatives</option>
+                                <option value="M10">Módulo 10: Food</option>
+                                <option value="M11">Módulo 11: Vacations</option>
+                                <option value="M12">Módulo 12: Ordering</option>
+                            </select>
+                        </div>
+
+                        <button onclick="navigateModule('next')" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2.5 px-6 rounded-xl text-sm transition-all flex items-center gap-2 shadow-md">
+                            Siguiente <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <p class="text-center text-xs text-slate-400 mt-4">
+                        <i class="fa-solid fa-info-circle"></i> Selecciona un módulo o usa los botones para navegar (simulación).
+                    </p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-8">
+            <div class="space-y-4 max-w-2xl">
+                <h4 class="text-lg font-bold text-indigo-400 flex items-center gap-2"><i class="fa-solid fa-building-columns"></i> Créditos Institucionales</h4>
+                <div class="text-xs text-slate-400 leading-relaxed space-y-1.5">
+                    <p><strong class="text-slate-300 font-bold uppercase tracking-wider">UNAD:</strong> Universidad Nacional Abierta y a Distancia</p>
+                    <p>Vicerrectoría de Inclusión Social para el Desarrollo Regional y Proyección Comunitaria (VIDER)</p>
+                    <p>Plan Integral de Cobertura con Enfoque Territorial (PIC-ET)</p>
+                </div>
+            </div>
+            
+            <div class="space-y-4 text-left md:text-right border-t md:border-t-0 md:border-l border-slate-800 pt-6 md:pt-0 md:pl-8">
+                <h4 class="text-lg font-bold text-emerald-400 flex items-center md:justify-end gap-2"><i class="fa-solid fa-chalkboard-user"></i> Autoría y Diseño</h4>
+                <div class="text-xs text-slate-400 leading-relaxed space-y-1.5">
+                    <p><strong class="text-slate-300">Stiven Eduardo T. Bermúdez</strong> - Lic. en Lengua Castellana</p>
+                    <p class="inline-flex items-center gap-2 mt-1 md:justify-end w-full"><i class="fa-solid fa-location-dot text-rose-400"></i> UDR - ZONA SUR, Valle del Guamuez</p>
+                    <div class="mt-4 pt-4 border-t border-slate-800/50 flex flex-col items-start md:items-end">
+                        <span class="text-indigo-400 font-black tracking-widest uppercase text-sm">UNAD © 2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Custom -->
+    <div id="customModal" class="fixed inset-0 bg-slate-950/80 z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-slate-900 border border-indigo-500/30 rounded-2xl p-6 max-w-sm w-full text-center space-y-4 shadow-2xl">
+            <div class="w-12 h-12 rounded-full bg-indigo-600/20 text-indigo-400 flex items-center justify-center mx-auto text-xl">
+                <i id="modalIcon" class="fa-solid fa-circle-info"></i>
+            </div>
+            <h4 id="modalTitle" class="text-lg font-bold text-white">Mensaje</h4>
+            <p id="modalBody" class="text-sm text-slate-300 leading-relaxed">Mensaje dinámico.</p>
+            <button onclick="closeModal()" class="w-full bg-slate-850 hover:bg-slate-800 text-slate-200 font-bold py-2 px-4 rounded-xl border border-slate-700 text-sm transition-all">Entendido</button>
+        </div>
+    </div>
+
+    <script>
+        // ===== NAVEGACIÓN Y UI =====
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-indigo-600', 'text-white');
+                btn.classList.add('hover:bg-slate-700', 'text-slate-300');
+            });
+            document.getElementById('tab-' + tabId).classList.remove('hidden');
+            const activeBtn = document.querySelector(`[data-target="${tabId}"]`);
+            if(activeBtn) {
+                activeBtn.classList.add('active', 'bg-indigo-600', 'text-white');
+                activeBtn.classList.remove('hover:bg-slate-700', 'text-slate-300');
+            }
+        }
+
+        function switchSituation(sitId) {
+            document.querySelectorAll('.situation-pane').forEach(pane => pane.classList.add('hidden'));
+            document.querySelectorAll('.sit-tab-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-indigo-600', 'text-white');
+                btn.classList.add('bg-slate-900', 'text-slate-300', 'hover:bg-slate-700');
+            });
+            document.getElementById('sit-' + sitId).classList.remove('hidden');
+            const activeBtn = document.getElementById('btn-sit-' + sitId);
+            if(activeBtn) {
+                activeBtn.classList.add('active', 'bg-indigo-600', 'text-white');
+                activeBtn.classList.remove('bg-slate-900', 'text-slate-300', 'hover:bg-slate-700');
+            }
+        }
+
+        function showModal(title, body, iconClass = "fa-solid fa-circle-info") {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalBody').textContent = body;
+            document.getElementById('modalIcon').className = iconClass;
+            document.getElementById('customModal').classList.remove('hidden');
+        }
+        function closeModal() {
+            document.getElementById('customModal').classList.add('hidden');
+        }
+
+        // ===== VOCABULARIO (30 VERBOS) =====
+        const vocabularyData = [
+            // /ʌ/ sound verbs
+            { word: "Cut", meaning: "Cortar", ipa: "/kʌt/", sound: "/ʌ/" },
+            { word: "Touch", meaning: "Tocar", ipa: "/tʌtʃ/", sound: "/ʌ/" },
+            { word: "Run", meaning: "Correr", ipa: "/rʌn/", sound: "/ʌ/" },
+            { word: "Jump", meaning: "Saltar", ipa: "/dʒʌmp/", sound: "/ʌ/" },
+            { word: "Come", meaning: "Venir", ipa: "/kʌm/", sound: "/ʌ/" },
+            { word: "Shut", meaning: "Cerrar", ipa: "/ʃʌt/", sound: "/ʌ/" },
+            { word: "Scrub", meaning: "Fregar", ipa: "/skrʌb/", sound: "/ʌ/" },
+            { word: "Brush", meaning: "Cepillar", ipa: "/brʌʃ/", sound: "/ʌ/" },
+            { word: "Rush", meaning: "Apresurarse", ipa: "/rʌʃ/", sound: "/ʌ/" },
+            { word: "Hug", meaning: "Abrazar", ipa: "/hʌɡ/", sound: "/ʌ/" },
+            // /ʊ/ sound verbs
+            { word: "Put", meaning: "Poner", ipa: "/pʊt/", sound: "/ʊ/" },
+            { word: "Push", meaning: "Empujar", ipa: "/pʊʃ/", sound: "/ʊ/" },
+            { word: "Pull", meaning: "Halar", ipa: "/pʊl/", sound: "/ʊ/" },
+            { word: "Look", meaning: "Mirar", ipa: "/lʊk/", sound: "/ʊ/" },
+            { word: "Cook", meaning: "Cocinar", ipa: "/kʊk/", sound: "/ʊ/" },
+            { word: "Hook", meaning: "Enganchar", ipa: "/hʊk/", sound: "/ʊ/" },
+            { word: "Took", meaning: "Tomó (Pasado)", ipa: "/tʊk/", sound: "/ʊ/" },
+            { word: "Book", meaning: "Reservar", ipa: "/bʊk/", sound: "/ʊ/" },
+            { word: "Stand", meaning: "Ponerse de pie", ipa: "/stænd/", sound: "Other" },
+            { word: "Sit", meaning: "Sentarse", ipa: "/sɪt/", sound: "Other" },
+            { word: "Stop", meaning: "Parar", ipa: "/stɒp/", sound: "Other" },
+            { word: "Listen", meaning: "Escuchar", ipa: "/ˈlɪsən/", sound: "Other" },
+            { word: "Wait", meaning: "Esperar", ipa: "/weɪt/", sound: "Other" },
+            { word: "Go", meaning: "Ir", ipa: "/ɡoʊ/", sound: "Other" },
+            { word: "Walk", meaning: "Caminar", ipa: "/wɔːk/", sound: "Other" },
+            { word: "Talk", meaning: "Hablar", ipa: "/tɔːk/", sound: "Other" },
+            { word: "Read", meaning: "Leer", ipa: "/riːd/", sound: "Other" },
+            { word: "Write", meaning: "Escribir", ipa: "/raɪt/", sound: "Other" },
+            { word: "Wash", meaning: "Lavar", ipa: "/wɒʃ/", sound: "Other" },
+            { word: "Open", meaning: "Abrir", ipa: "/ˈoʊpən/", sound: "Other" }
+        ];
+
+        const tbody = document.getElementById('vocabularyTableBody');
+        vocabularyData.forEach(item => {
+            let badgeClass = '';
+            let badgeText = '';
+            if (item.sound === '/ʌ/') {
+                badgeClass = 'badge-ʌ';
+                badgeText = '/ʌ/ Relajada';
+            } else if (item.sound === '/ʊ/') {
+                badgeClass = 'badge-ʊ';
+                badgeText = '/ʊ/ Redondeada';
+            } else {
+                badgeClass = 'badge-other';
+                badgeText = 'Otro';
+            }
+            const tr = document.createElement('tr');
+            tr.className = "hover:bg-slate-800/60 transition-colors";
+            tr.innerHTML = `
+                <td class="p-4 font-mono font-bold">${item.word}</td>
+                <td class="p-4">${item.meaning}</td>
+                <td class="p-4 font-mono text-slate-400">${item.ipa}</td>
+                <td class="p-4"><span class="${badgeClass} px-2.5 py-1 rounded text-xs border">${badgeText}</span></td>
+                <td class="p-4 text-center">
+                    <button onclick="playCustomAudio('${item.word}')" class="bg-slate-700/50 hover:bg-indigo-600 text-indigo-300 hover:text-white font-semibold px-3 py-1.5 rounded-xl text-xs transition-all">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </button>
+                </td>
+            `;
+            tbody.appendChild(tr);
+        });
+
+        // ===== MINIJUEGO =====
+        let currentWordIndex = 0;
+        function nextGameWord() {
+            currentWordIndex = Math.floor(Math.random() * vocabularyData.length);
+            document.getElementById('game-word').textContent = vocabularyData[currentWordIndex].word.toUpperCase();
+            document.getElementById('game-feedback').textContent = "";
+        }
+        function playGameWord() { playCustomAudio(vocabularyData[currentWordIndex].word); }
+        function checkPhoneme(phonemeChoice) {
+            const wordObj = vocabularyData[currentWordIndex];
+            if (wordObj.sound === phonemeChoice) {
+                document.getElementById('game-feedback').className = "text-sm font-semibold text-emerald-400 mt-2";
+                document.getElementById('game-feedback').innerHTML = `<i class="fa-solid fa-circle-check"></i> ¡Excelente!`;
+                setTimeout(nextGameWord, 2000);
+            } else {
+                document.getElementById('game-feedback').className = "text-sm font-semibold text-rose-400 mt-2";
+                document.getElementById('game-feedback').innerHTML = `<i class="fa-solid fa-circle-xmark"></i> Incorrecto. Vuelve a escuchar.`;
+            }
+        }
+
+        // ===== DRAG & DROP =====
+        function checkDragOption(type) {
+            const feedback = document.getElementById('drag-feedback');
+            if (type === 'correct') {
+                feedback.className = "text-sm font-semibold text-emerald-400 mt-2 text-center";
+                feedback.innerHTML = `<i class="fa-solid fa-check-circle"></i> ¡Correcto! El imperativo se dirige directo a la acción sin pronombre.`;
+            } else {
+                feedback.className = "text-sm font-semibold text-rose-400 mt-2 text-center";
+                feedback.innerHTML = `<i class="fa-solid fa-xmark-circle"></i> Incorrecto. Agregar pronombre arruina la forma imperativa en inglés.`;
+            }
+        }
+
+        // ===== PREGUNTAS POR SITUACIÓN =====
+        function checkSitQuestion(qId, btnElement) {
+            const container = btnElement.closest('.grid');
+            const allBtns = container.querySelectorAll('.sit-q-btn');
+            const feedbackDiv = document.getElementById(`feedback-${qId}`);
+            
+            allBtns.forEach(b => {
+                b.disabled = true;
+                b.classList.add('disabled');
+                if(b.getAttribute('data-correct') === 'true') {
+                    b.classList.add('bg-emerald-900/40', 'border-emerald-500', 'text-emerald-300');
+                } else {
+                    b.classList.add('opacity-50');
+                }
+            });
+
+            feedbackDiv.classList.remove('hidden');
+            if(btnElement.getAttribute('data-correct') === 'true') {
+                feedbackDiv.className = "mt-2 text-sm font-bold text-emerald-400";
+                feedbackDiv.innerHTML = `<i class="fa-solid fa-check-circle"></i> ¡Correcto!`;
+            } else {
+                btnElement.classList.add('bg-rose-900/40', 'border-rose-500', 'text-rose-300', 'opacity-100');
+                feedbackDiv.className = "mt-2 text-sm font-bold text-rose-400";
+                feedbackDiv.innerHTML = `<i class="fa-solid fa-times-circle"></i> Incorrecto. La respuesta correcta está resaltada en verde.`;
+            }
+        }
+
+        // ===== SCRAMBLE =====
+        const scrambleData = [
+            { id: 1, text: "Chop the onions and boil the water.", words: ["water.", "and", "the", "Chop", "the", "onions", "boil"] },
+            { id: 2, text: "Don't touch the hot pan please.", words: ["touch", "Don't", "please.", "pan", "the", "hot"] },
+            { id: 3, text: "Put the salt in the soup now.", words: ["Put", "in", "now.", "the", "soup", "the", "salt"] }
+        ];
+        let currentScramble = 0;
+        let builtSentence = [];
+
+        function initScramble() {
+            const data = scrambleData[currentScramble];
+            document.getElementById('scramble-level').innerText = `Oración ${currentScramble + 1} de ${scrambleData.length}`;
+            const bank = document.getElementById('scramble-word-bank');
+            const box = document.getElementById('scramble-answer-box');
+            bank.innerHTML = ''; box.innerHTML = '';
+            box.classList.remove('border-emerald-500', 'bg-emerald-900/20', 'border-rose-500', 'bg-rose-900/20');
+            document.getElementById('scramble-feedback').innerText = '';
+            document.getElementById('scramble-listen-btn').classList.add('hidden');
+            builtSentence = [];
+
+            [...data.words].sort(() => Math.random() - 0.5).forEach((w) => {
+                const btn = document.createElement('button');
+                btn.className = "bg-slate-800 hover:bg-indigo-600 text-slate-200 border border-slate-600 px-3 py-1.5 rounded-lg text-sm font-mono transition-all shadow-sm";
+                btn.innerText = w;
+                btn.onclick = () => moveWordToAnswer(btn, w);
+                bank.appendChild(btn);
+            });
+        }
+        function moveWordToAnswer(btn, word) {
+            builtSentence.push(word); btn.remove();
+            const span = document.createElement('span');
+            span.className = "bg-indigo-600 text-white px-3 py-1.5 rounded-lg text-sm font-mono shadow-md pointer-events-none";
+            span.innerText = word;
+            document.getElementById('scramble-answer-box').appendChild(span);
+            checkScrambleStatus();
+        }
+        function returnScrambleWord() { if(builtSentence.length > 0) initScramble(); }
+        function checkScrambleStatus() {
+            const data = scrambleData[currentScramble];
+            if (builtSentence.length === data.words.length) {
+                if (builtSentence.join(" ") === data.text) {
+                    document.getElementById('scramble-feedback').innerHTML = `<span class="text-emerald-400"><i class="fa-solid fa-check"></i> ¡Excelente Sintaxis!</span>`;
+                    document.getElementById('scramble-answer-box').classList.add('border-emerald-500', 'bg-emerald-900/20');
+                    document.getElementById('scramble-listen-btn').classList.remove('hidden');
+                } else {
+                    document.getElementById('scramble-feedback').innerHTML = `<span class="text-rose-400"><i class="fa-solid fa-xmark"></i> Orden incorrecto. Haz clic en la caja para reiniciar.</span>`;
+                    document.getElementById('scramble-answer-box').classList.add('border-rose-500', 'bg-rose-900/20');
+                }
+            }
+        }
+        function playScrambleAudio() { playCustomAudio(scrambleData[currentScramble].text); }
+        function nextScramble() { currentScramble = (currentScramble + 1) % scrambleData.length; initScramble(); }
+
+        // ===== TTS CON VOLUMEN Y VOCES =====
+        const pcmToWav = (pcmData, sampleRate) => {
+            const buffer = new ArrayBuffer(44 + pcmData.length * 2);
+            const view = new DataView(buffer);
+            view.setUint32(0, 0x46464952, true); view.setUint32(4, 36 + pcmData.length * 2, true); view.setUint32(8, 0x45564157, true); view.setUint32(12, 0x20746d66, true); view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, 1, true); view.setUint32(24, sampleRate, true); view.setUint32(28, sampleRate * 2, true); view.setUint16(32, 2, true); view.setUint16(34, 16, true); view.setUint32(36, 0x61746164, true); view.setUint32(40, pcmData.length * 2, true);
+            for (let i = 0; i < pcmData.length; i++) view.setInt16(44 + i * 2, pcmData[i], true);
+            return new Blob([buffer], { type: 'audio/wav' });
+        };
+        const base64ToArrayBuffer = (base64) => {
+            const str = window.atob(base64); const bytes = new Uint8Array(str.length);
+            for (let i = 0; i < str.length; i++) bytes[i] = str.charCodeAt(i);
+            return bytes.buffer;
+        };
+
+        async function fetchGeminiTTS(text, voice) {
+            const apiKey = "";
+            const payload = { contents: [{ parts: [{ text }] }], generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } } };
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${apiKey}`;
+            try {
+                const res = await fetch(url, { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload)});
+                const data = await res.json();
+                const b64 = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
+                if (b64) return URL.createObjectURL(pcmToWav(new Int16Array(base64ToArrayBuffer(b64)), 24000));
+            } catch(e) { console.warn("TTS Error, fallback triggered."); }
+            return null;
+        }
+
+        function playLocalSpeech(text) {
+            const synth = window.speechSynthesis;
+            if(!synth) return;
+            synth.cancel();
+            const u = new SpeechSynthesisUtterance(text); u.lang="en-US";
+            synth.speak(u);
+        }
+
+        function getVolume() {
+            const slider = document.getElementById('volumeSlider');
+            return parseFloat(slider.value);
+        }
+
+        document.getElementById('volumeSlider').addEventListener('input', function() {
+            document.getElementById('volumeDisplay').textContent = this.value + 'x';
+        });
+
+        async function playCustomAudio(text) {
+            const voice = document.getElementById('voiceSelector').value;
+            const rate = document.getElementById('voiceSpeed').value;
+            const volume = getVolume();
+            const buttons = document.querySelectorAll('.audio-control-btn');
+            buttons.forEach(b => b.classList.add('playing'));
+            try {
+                const url = await fetchGeminiTTS(text, voice);
+                if(url) {
+                    const audio = new Audio(url);
+                    audio.playbackRate = parseFloat(rate);
+                    audio.volume = Math.min(volume, 2.0);
+                    audio.play();
+                    audio.onended = () => buttons.forEach(b => b.classList.remove('playing'));
+                } else { throw new Error("Fallback"); }
+            } catch(e) {
+                playLocalSpeech(text);
+                setTimeout(() => buttons.forEach(b => b.classList.remove('playing')), 1500);
+            }
+        }
+
+        function speakSandbox() {
+            const text = document.getElementById('sandboxText').value;
+            if(!text.trim()) {
+                showModal("Lector Vacío", "Por favor redacta un comando en la caja de texto.", "fa-solid fa-triangle-exclamation");
+                return;
+            }
+            playCustomAudio(text);
+        }
+
+        // ===== NAVEGACIÓN ENTRE MÓDULOS =====
+        function navigateModule(direction) {
+            const selector = document.getElementById('moduleSelector');
+            const currentIndex = selector.selectedIndex;
+            let newIndex;
+            if (direction === 'prev') {
+                newIndex = Math.max(0, currentIndex - 1);
+            } else {
+                newIndex = Math.min(selector.options.length - 1, currentIndex + 1);
+            }
+            if (newIndex !== currentIndex) {
+                selector.selectedIndex = newIndex;
+                const selectedOption = selector.options[newIndex];
+                showModal(
+                    "Navegando a " + selectedOption.text,
+                    "Simulación: has cambiado al " + selectedOption.text + ". En producción, este enlace te llevaría al OVI correspondiente.",
+                    "fa-solid fa-arrow-right"
+                );
+            } else {
+                showModal("Límite alcanzado", "Ya estás en el " + (direction === 'prev' ? 'primer' : 'último') + " módulo disponible.", "fa-solid fa-info-circle");
+            }
+        }
+
+        // ===== DESCARGA OFFLINE =====
+        function downloadOfflineOVI() {
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'OVI_Modulo_04_Commands_Offline.html';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(link.href);
+
+            const btn = document.getElementById('btnDownloadOffline');
+            const originalHTML = btn.innerHTML;
+            btn.innerHTML = '<i class="fa-solid fa-check text-xl"></i> ¡OVI Descargado!';
+            btn.classList.replace('bg-emerald-600', 'bg-indigo-600');
+            btn.classList.replace('hover:bg-emerald-500', 'hover:bg-indigo-500');
+            setTimeout(() => {
+                btn.innerHTML = originalHTML;
+                btn.classList.replace('bg-indigo-600', 'bg-emerald-600');
+                btn.classList.replace('hover:bg-indigo-500', 'hover:bg-emerald-500');
+            }, 3000);
+        }
+
+        // ===== INICIALIZACIÓN =====
+        window.onload = function() {
+            nextGameWord();
+            initScramble();
+            switchTab('pedagogia');
+        };
+    </script>
+</body>
+</html>
